@@ -50,7 +50,9 @@ namespace Emby.Server.Implementations.Dto
                     BaseItemKind.MusicArtist,
                     BaseItemKind.MusicVideo,
                     BaseItemKind.Series,
-                    BaseItemKind.Trailer
+                    BaseItemKind.Trailer,
+                    BaseItemKind.Photo,
+                    BaseItemKind.Video
                 ]
             },
             {
@@ -80,7 +82,9 @@ namespace Emby.Server.Implementations.Dto
                     BaseItemKind.MusicArtist,
                     BaseItemKind.MusicVideo,
                     BaseItemKind.Series,
-                    BaseItemKind.Trailer
+                    BaseItemKind.Trailer,
+                    BaseItemKind.Photo,
+                    BaseItemKind.Video
                 ]
             },
             {
@@ -93,7 +97,9 @@ namespace Emby.Server.Implementations.Dto
                     BaseItemKind.MusicArtist,
                     BaseItemKind.MusicVideo,
                     BaseItemKind.Series,
-                    BaseItemKind.Trailer
+                    BaseItemKind.Trailer,
+                    BaseItemKind.Photo,
+                    BaseItemKind.Video
                 ]
             },
             {
@@ -106,7 +112,9 @@ namespace Emby.Server.Implementations.Dto
                     BaseItemKind.MusicArtist,
                     BaseItemKind.MusicVideo,
                     BaseItemKind.Series,
-                    BaseItemKind.Trailer
+                    BaseItemKind.Trailer,
+                    BaseItemKind.Photo,
+                    BaseItemKind.Video
                 ]
             }
         }.ToFrozenDictionary();
@@ -531,6 +539,8 @@ namespace Emby.Server.Implementations.Dto
             dto.ArtistCount = counts.ArtistCount;
             dto.EpisodeCount = counts.EpisodeCount;
             dto.MovieCount = counts.MovieCount;
+            dto.VideoCount = counts.VideoCount;
+            dto.PhotoCount = counts.PhotoCount;
             dto.MusicVideoCount = counts.MusicVideoCount;
             dto.ProgramCount = counts.ProgramCount;
             dto.SeriesCount = counts.SeriesCount;
@@ -562,6 +572,8 @@ namespace Emby.Server.Implementations.Dto
                 dto.AlbumCount = taggedItems.Count(i => i is MusicAlbum);
                 dto.EpisodeCount = taggedItems.Count(i => i is Episode);
                 dto.MovieCount = taggedItems.Count(i => i is Movie);
+                dto.VideoCount = taggedItems.Count(i => i is Video);
+                dto.PhotoCount = taggedItems.Count(i => i is Photo);
                 dto.TrailerCount = taggedItems.Count(i => i is Trailer);
                 dto.MusicVideoCount = taggedItems.Count(i => i is MusicVideo);
                 dto.SeriesCount = taggedItems.Count(i => i is Series);

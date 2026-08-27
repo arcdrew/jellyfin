@@ -89,6 +89,14 @@ public class ItemCountService : IItemCountService
             {
                 result.MovieCount = count.Count;
             }
+            else if (string.Equals(count.Key, lookup[BaseItemKind.Video], StringComparison.Ordinal))
+            {
+                result.VideoCount = count.Count;
+            }
+            else if (string.Equals(count.Key, lookup[BaseItemKind.Photo], StringComparison.Ordinal))
+            {
+                result.PhotoCount = count.Count;
+            }
             else if (string.Equals(count.Key, lookup[BaseItemKind.MusicVideo], StringComparison.Ordinal))
             {
                 result.MusicVideoCount = count.Count;
@@ -218,6 +226,14 @@ public class ItemCountService : IItemCountService
             else if (string.Equals(count.Key, lookup[BaseItemKind.Movie], StringComparison.Ordinal))
             {
                 result.MovieCount = count.Count;
+            }
+            else if (string.Equals(count.Key, lookup[BaseItemKind.Video], StringComparison.Ordinal))
+            {
+                result.VideoCount = count.Count;
+            }
+            else if (string.Equals(count.Key, lookup[BaseItemKind.Photo], StringComparison.Ordinal))
+            {
+                result.PhotoCount = count.Count;
             }
             else if (string.Equals(count.Key, lookup[BaseItemKind.MusicVideo], StringComparison.Ordinal))
             {

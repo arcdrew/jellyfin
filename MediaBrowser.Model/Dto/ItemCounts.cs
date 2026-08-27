@@ -12,6 +12,18 @@ namespace MediaBrowser.Model.Dto
         public int MovieCount { get; set; }
 
         /// <summary>
+        /// Gets or sets the video count.
+        /// </summary>
+        /// <value>The video count.</value>
+        public int VideoCount { get; set; }
+
+        /// <summary>
+        /// Gets or sets the photo count.
+        /// </summary>
+        /// <value>The photo count.</value>
+        public int PhotoCount { get; set; }
+
+        /// <summary>
         /// Gets or sets the series count.
         /// </summary>
         /// <value>The series count.</value>
@@ -83,7 +95,7 @@ namespace MediaBrowser.Model.Dto
         /// <returns>The total of the counts.</returns>
         public int TotalItemCount()
         {
-            return MovieCount + SeriesCount + EpisodeCount + ArtistCount + ProgramCount + TrailerCount + SongCount + AlbumCount + MusicVideoCount + BoxSetCount + BookCount;
+            return MovieCount + VideoCount + PhotoCount + SeriesCount + EpisodeCount + ArtistCount + ProgramCount + TrailerCount + SongCount + AlbumCount + MusicVideoCount + BoxSetCount + BookCount;
         }
     }
 }

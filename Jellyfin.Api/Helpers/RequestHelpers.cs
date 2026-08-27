@@ -171,6 +171,8 @@ public static class RequestHelpers
                 dto.SeriesCount = counts.SeriesCount;
                 dto.EpisodeCount = counts.EpisodeCount;
                 dto.MovieCount = counts.MovieCount;
+                dto.VideoCount = counts.VideoCount;
+                dto.PhotoCount = counts.PhotoCount;
                 dto.TrailerCount = counts.TrailerCount;
                 dto.AlbumCount = counts.AlbumCount;
                 dto.SongCount = counts.SongCount;
